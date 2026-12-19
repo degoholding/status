@@ -26,7 +26,7 @@
     "uptime": "41.25%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "39.46%",
+    "uptimeMonth": "39.47%",
     "uptimeYear": "41.25%",
     "time": 1394,
     "timeDay": 2444,
@@ -341,17 +341,17 @@
     "url": "https://abachemical.com",
     "icon": "https://icons.duckduckgo.com/ip3/abachemical.com.ico",
     "slug": "aba-chemical",
-    "status": "down",
+    "status": "up",
     "uptime": "97.13%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
+    "uptimeDay": "99.89%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "97.82%",
     "uptimeYear": "97.13%",
-    "time": 3225,
-    "timeDay": 0,
-    "timeWeek": 3964,
-    "timeMonth": 3322,
-    "timeYear": 3225,
+    "time": 3224,
+    "timeDay": 2821,
+    "timeWeek": 3822,
+    "timeMonth": 3307,
+    "timeYear": 3224,
     "dailyMinutesDown": {
       "2026-07-28": 50,
       "2026-07-30": 170,
@@ -417,7 +417,7 @@
       "2026-11-21": 267,
       "2026-11-26": 589,
       "2026-12-11": 97,
-      "2026-12-19": 1
+      "2026-12-19": 2
     }
   },
   {
